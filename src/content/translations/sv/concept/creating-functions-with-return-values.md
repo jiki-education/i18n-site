@@ -4,36 +4,36 @@ type: "concept"
 slug: "creating-functions-with-return-values"
 title: "Ge dina funktioner returvärden"
 status: "published"
-source_repo: "front-end"
-source_path: "curriculum/src/concepts/creating-functions-with-return-values/source.md"
+source_repo: "i18n"
+source_path: "locales/sv/curriculum/concepts/creating-functions-with-return-values/page.md"
 en_md5: "51d31f709a7051c29b499a31ad68555e"
-governance_sha: "18055e8"
-content_version: "eaabf2814815"
-published_at: "2026-08-03"
+governance_sha: "a5ccff6a"
+content_version: "c1be95358cdb"
+published_at: "2026-11-30"
 ---
 
-Nu vet du hur du skapar funktioner både med och utan indata. Det finns en sista sak kvar att lära sig, och sedan är du expert på att bygga funktioner: hur du ger dina funktioner en rutschkana.
+Nu vet du hur du skapar funktioner både med och utan indata. Det finns en sista sak kvar att lära sig, och sedan är du expert på att bygga funktioner: hur du ger dina funktioner en returränna.
 
 Du har redan använt massor av funktioner som returnerar saker. `isAlienAbove` (finns det en rymdvarelse ovanför) ger dig tillbaka sant eller falskt. `Math.randomInt(1, 10)` (`Math` betyder matematik och `randomInt` slumpmässigt heltal) ger dig tillbaka ett slumptal.
 
-När Jiki använder de här funktionerna kommer något ut ur rutschkanan, som han sedan kan gå vidare och använda.
+När Jiki använder de här funktionerna kommer något ut ur returrännan, som han sedan kan gå vidare och använda.
 
 <img
   class="concept-image"
   src="/static/images/concept-assets/creating-functions-with-return-values/output-chute.webp"
-  alt="Jiki fångar upp ett värde när det kommer ut ur en maskins rutschkana"
+  alt="Jiki fångar upp ett värde när det kommer ut ur en maskins returränna"
   width="500"
   height="312"
 />
 
 För att göra det här behöver vi ännu ett nytt nyckelord, och det är nyckelordet `return`.
 
-Nyckelordet `return` säger åt mini-Jiki att knuffa ut något genom rutschkanan.
+Nyckelordet `return` säger åt mini-Jiki att knuffa ut något genom returrännan.
 
 <img
   class="concept-image"
   src="/static/images/concept-assets/creating-functions-with-return-values/return-keyword-push.webp"
-  alt="Mini-Jiki inne i maskinen knuffar ut värdet 42 genom rutschkanan"
+  alt="Mini-Jiki inne i maskinen knuffar ut värdet 42 genom returrännan"
   width="500"
   height="335"
 />
@@ -49,7 +49,7 @@ function meaningOfLife() {
 <img
   class="concept-image"
   src="/static/images/concept-assets/creating-functions-with-return-values/meaning-of-life-42.webp"
-  alt="Maskinen meaningOfLife skickar ut talet 42 genom sin rutschkana"
+  alt="Maskinen meaningOfLife skickar ut talet 42 genom sin returränna"
   width="500"
   height="323"
 />

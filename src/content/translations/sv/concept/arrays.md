@@ -7,9 +7,9 @@ status: "published"
 source_repo: "i18n"
 source_path: "locales/sv/curriculum/concepts/arrays/page.md"
 en_md5: "d26ccb9e04fbc77129f3199d63a95017"
-governance_sha: "51d8294a"
-content_version: "4c6c469dd0fe"
-published_at: "2026-11-21"
+governance_sha: "a5ccff6a"
+content_version: "6177157f69fa"
+published_at: "2026-11-30"
 ---
 
 Du har använt tal och strängar och booleska värden, det fina ordet för sant och falskt, och de här olika sorterna kallar vi datatyper (_data types_ på engelska). Nu ska vi lägga till vår första sammansatta datatyp (_compound data type_ på engelska).
@@ -26,7 +26,7 @@ En array innehåller alltså en massa saker, men den är ett enda helt element, 
 
 Jiki kan ta den där arrayen, den där kedjan, och lägga den i en låda, precis som han kan lägga en sträng i en låda eller ett tal i en låda.
 
-Han kan stoppa den i inkastet på en maskin. Han kan dra ut den ur en rutschkana. Den här arrayen är en enda sak, och Jiki jobbar med den på precis samma sätt som han jobbar med strängar, tal och allt annat du har sett hittills.
+Han kan stoppa den i inkastet på en maskin. Han kan dra ut den ur en returränna. Den här arrayen är en enda sak, och Jiki jobbar med den på precis samma sätt som han jobbar med strängar, tal och allt annat du har sett hittills.
 
 I kod ser en array faktiskt också lite ut som en kedja. Den har hakparenteser (`[]`) i ändarna och sedan en massa saker som är hopkedjade, åtskilda med kommatecken.
 

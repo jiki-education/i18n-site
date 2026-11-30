@@ -4,12 +4,12 @@ type: "concept"
 slug: "dictionaries"
 title: "Uppslagstabeller"
 status: "published"
-source_repo: "front-end"
-source_path: "curriculum/src/concepts/dictionaries/source.md"
+source_repo: "i18n"
+source_path: "locales/sv/curriculum/concepts/dictionaries/page.md"
 en_md5: "b8a26ad63301df1d00ce08e1e429cf05"
-governance_sha: "18055e8"
-content_version: "d599e09230fd"
-published_at: "2026-08-03"
+governance_sha: "a5ccff6a"
+content_version: "0c387cd3fb14"
+published_at: "2026-11-30"
 ---
 
 Arrayer är vårt förstahandsval när vi har en lista med någonting: en lista med mentorer, en lista med poäng, en lista med ingredienser. Så fort du har en lista vill du använda en array.
@@ -28,7 +28,7 @@ Till vänster har du rubrikerna, orden `"name"`, `"age"`, `"birthplace"`, och de
 
 Och till höger, bredvid varje rubrik, har du själva datan, `"Jeremy"`, `42`, `"England"`, och dem kallar vi värden (_values_ på engelska).
 
-Precis som en array är en uppslagstabell en enda sak. Den är ett blad ur ett spiralblock. Och precis som med arrayer kan Jiki lägga den i en variabel, i en låda, eller använda den som indata till en funktion, eller få ut en uppslagstabell ur rutschkanan. Så här ser en uppslagstabell ut i kod. Vi använder klammerparenteser (`{}`) för att visa var den börjar och slutar, och inuti har du par: en nyckel till vänster, ett kolon och sedan värdet till höger. Och mellan varje par sätter vi ett kommatecken. Så när Jiki ser det här tar han fram sitt spiralblock. Han skriver `name`, `"Jeremy"`, `age`, `42`, och så vidare för varje par.
+Precis som en array är en uppslagstabell en enda sak. Den är ett blad ur ett spiralblock. Och precis som med arrayer kan Jiki lägga den i en variabel, i en låda, eller använda den som indata till en funktion, eller få ut en uppslagstabell ur returrännan. Så här ser en uppslagstabell ut i kod. Vi använder klammerparenteser (`{}`) för att visa var den börjar och slutar, och inuti har du par: en nyckel till vänster, ett kolon och sedan värdet till höger. Och mellan varje par sätter vi ett kommatecken. Så när Jiki ser det här tar han fram sitt spiralblock. Han skriver `name`, `"Jeremy"`, `age`, `42`, och så vidare för varje par.
 
 Och när han är klar river han av bladet och lägger det i en låda med etiketten `person`.
 

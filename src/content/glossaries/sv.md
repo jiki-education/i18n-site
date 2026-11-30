@@ -3,9 +3,9 @@ lang: "sv"
 name: "Swedish"
 family: null
 stage: "refining"
-governance_sha: "4caf34be"
-content_version: "5167f10851d8"
-published_at: "2026-09-26"
+governance_sha: "a5ccff6a"
+content_version: "b89d0d6ea9f3"
+published_at: "2026-11-30"
 term_count: 95
 category_id: 365
 forum_topic_id: 828
@@ -147,7 +147,7 @@ Load-bearing teaching terms.
 | chain (array metaphor) | kedja | Link = _länk_. |
 | machine (function metaphor) | maskin | A function is one of Jiki's _små maskiner_. |
 | input slot | inkast | The opening you drop something into, as on a coin-operated machine (_myntinkast_). |
-| return chute | rutschkana | The value slides back out down the _rutschkana_. Never _utkast_, which means "draft". |
+| return chute | returränna | _en returränna_, definite _returrännan_. Things go _i_ the chute and slide or fall out of it (_ut ur returrännan_, _genom returrännan_), never _på_. Never _utkast_, which means "draft". |
 | crank (machine crank) | vev | Jiki _vevar igång_ a machine. The verb is _veva_. |
 | shelves (storage) | hylla | Jiki's machines stand on a _hylla_. |
 | warehouse (Jiki's warehouse) | lager | Where Jiki hangs out and keeps his machine shelf (_Jikis lager_). |
@@ -174,6 +174,21 @@ How to phrase a bracket in running prose is in `guide.md`.
 ---
 
 ## Decision log
+
+### 2026-12-01: `return chute` is `returränna`, not `rutschkana`
+
+**Decided by:** native speaker (martonsz) on the pinned Swedish glossary thread, forum topic
+828, post #11 (https://forum.jiki.io/t/828/11). **Status:** settled.
+**Terms affected:** `return chute`.
+
+_rutschkana_ was one of the three metaphor renderings the bootstrap entry below flagged as
+chosen on judgement and wanting a native speaker's eye. martonsz asked to change it and
+offered two options, _returkanal_ and _returränna_. We took _returränna_ (en returränna,
+returrännan). _ränna_ is the everyday word for a chute that things slide down, so it keeps
+Jiki's physical picture, and _retur-_ matches _returnera_ and _returvärde_. _returkanal_ also
+names a technical return signal path. With this entry, the return chute is no longer an
+unconfirmed draft. A chute takes _i_ where a slide took _på_, and things slide or fall out of
+it.
 
 ### 2026-08-06: Translation engine confirmed as `fable`
 

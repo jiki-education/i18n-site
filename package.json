@@ -12,7 +12,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "wrangler dev",
-    "deploy": "astro build && wrangler deploy",
+    "deploy": "wrangler deploy",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
